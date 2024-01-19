@@ -1,1 +1,19 @@
-Welcome to the paper-survey wiki!
+Format
+
+## Research Paper
+
+```
+## Source
+
+## Summary
+
+## Background
+
+## Proposed Method
+
+## Experiment
+
+## Impression
+
+## Reference
+```
