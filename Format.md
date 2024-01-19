@@ -1,4 +1,4 @@
-Format
+List of format. Ideas come from https://github.com/konabuta/my-survey/wiki/Reference-work.
 
 ## Research Paper
 
